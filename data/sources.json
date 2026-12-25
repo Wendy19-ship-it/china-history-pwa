@@ -1,0 +1,86 @@
+[
+  {
+    "name": "The Cambridge History of China, Vol. 14",
+    "type": "学术史著",
+    "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/8016F7C8F10B7896679E6489C9C62C52",
+    "note": "覆盖1949—1965年政治、经济、文化与外交史。"
+  },
+  {
+    "name": "The Cambridge History of China, Vol. 15",
+    "type": "学术史著",
+    "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/C2A7D44B32EDD8F4509F1D534B33339C",
+    "note": "研究文革及其后续发展，涉及史料冲突与历史解释。"
+  },
+  {
+    "name": "China: A New History（JSTOR）",
+    "type": "学术史著",
+    "url": "https://www.jstor.org/stable/j.ctvjghv1z",
+    "note": "中华人民共和国成立以来的阶段性历史概述。"
+  },
+  {
+    "name": "The State and Capitalism in China",
+    "type": "学术研究",
+    "url": "https://www.cambridge.org/core/elements/state-and-capitalism-in-china/621573281A601FF77F085386336A991D",
+    "note": "讨论国家社会主义、改革开放与中国政治经济制度。"
+  },
+  {
+    "name": "National Security Archive：1989年解密档案专题",
+    "type": "解密档案专题",
+    "url": "https://nsarchive.gwu.edu/news/china/2019-06-04/tiananmen-massacre-30th-anniversary-china-declassified",
+    "note": "美国解密文件及其对1989年政治危机的记录；属于美国档案视角，须与其他来源互证。"
+  },
+  {
+    "name": "Junyan Jiang：Man versus Machine",
+    "type": "学术研究",
+    "url": "https://academic.oup.com/book/57361/chapter-abstract/464662846",
+    "note": "分析中共党组织与最高领导人个人权力之间的张力。"
+  },
+  {
+    "name": "Peter Nan-Shong Lee：后毛时代接班政治",
+    "type": "学术研究",
+    "url": "https://www.cambridge.org/core/books/abs/informal-politics-in-east-asia/informal-politics-of-leadership-succession-in-postmao-china/363175DBC416E36E8CCBEA84F53F6DB8",
+    "note": "研究领导层接班与非正式政治。"
+  },
+  {
+    "name": "Andrew G. Walder：文革的悖论性遗产",
+    "type": "学术论文",
+    "url": "https://www.cambridge.org/core/journals/china-quarterly/article/bending-the-arc-of-chinese-history-the-cultural-revolutions-paradoxical-legacy/FA706A6259A55269ED7ADBAD19B6B120",
+    "note": "分析文革对国家组织结构及改革路径的长期影响。"
+  },
+  {
+    "name": "Columbia University：Asia for Educators",
+    "type": "大学教学资源",
+    "url": "https://afe.easia.columbia.edu/main_pop/kpct/ct_china.htm",
+    "note": "中华人民共和国历史与党国制度教学概述。"
+  },
+  {
+    "name": "Wilson Center Digital Archive",
+    "type": "数字档案馆",
+    "url": "https://digitalarchive.wilsoncenter.org/",
+    "note": "冷战时期国际关系、外交与政策文件。"
+  },
+  {
+    "name": "China Digital Times",
+    "type": "数字档案与媒体观察",
+    "url": "https://chinadigitaltimes.net/chinese/",
+    "note": "中国互联网审查、公共讨论与媒体材料；应回溯原始出处。"
+  },
+  {
+    "name": "Human Rights Watch",
+    "type": "人权报告",
+    "url": "https://www.hrw.org/",
+    "note": "人权状况、社会治理与政策争议调查。"
+  },
+  {
+    "name": "Freedom House — China",
+    "type": "国别报告",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2025",
+    "note": "政治权利与公民自由评估，属于特定评价框架。"
+  },
+  {
+    "name": "中国政府网",
+    "type": "官方文件入口",
+    "url": "https://www.gov.cn/",
+    "note": "政策文件、政府公报与官方表述；可用于确认正式立场，不自动等于完整历史解释。"
+  }
+]
