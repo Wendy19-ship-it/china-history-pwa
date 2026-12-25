@@ -1,1 +1,19 @@
-{"name":"中国1949+｜历史与权力档案","short_name":"中国1949+","lang":"zh-CN","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f2ed","theme_color":"#202b35","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "中国1949+｜历史与权力档案",
+  "short_name": "中国1949+",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f1eb",
+  "theme_color": "#202b35",
+  "lang": "zh-CN",
+  "description": "1949—2026中华人民共和国政治史与社会史学习档案",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
